@@ -1,0 +1,4 @@
+pywin32>=306
+winrt-runtime>=2.0
+winrt-Windows.Foundation>=2.0
+winrt-Windows.Media.Control>=2.0
