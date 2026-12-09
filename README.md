@@ -8,6 +8,9 @@ no próprio Explorer:
 * **Tags** (coluna "Marcas"): `⬜ Não assistido`, `⏳ Em andamento`, `✅ Concluído`.
 * **Clique direito → 🎬 Maratona** para marcar à mão, continuar ou ver o progresso.
 
+> 🤖 **Este projeto foi criado inteiramente pelo Claude**, a IA da Anthropic, usando o
+> [Claude Code](https://claude.com/claude-code). Veja [Créditos](#-créditos).
+
 ## ⬇️ Download
 
 1. Vá em **[Releases](../../releases/latest)** e baixe `MaratonaVideos-windows.zip`.
@@ -133,3 +136,21 @@ compila a DLL com o `csc.exe` do .NET Framework (já vem no Windows) e gera
 > Depois que os ícones estiverem instalados, o Explorer mantém a DLL aberta. Para
 > atualizar uma instalação, rode `desinstalar`, reinicie o Explorer, substitua a pasta e
 > execute de novo.
+
+## 🤖 Créditos
+
+Todo este projeto foi criado pelo **Claude** (modelo Claude Opus 5.5, da
+[Anthropic](https://www.anthropic.com)) usando o [Claude Code](https://claude.com/claude-code),
+a partir de pedidos em conversa com [Maximiano Andrade](https://github.com/Maximiano-Andrade),
+que definiu o que o programa deveria fazer e testou no dia a dia.
+
+O que o Claude fez:
+
+* **Código:** todo o código-fonte em Python (`maratona/`), a DLL dos ícones em C#
+  (`overlay/MaratonaOverlay.cs`), os scripts de build e os ícones ⏳ / ✅, desenhados
+  por código em `tools/build_overlay.py`.
+* **Diagnóstico:** encontrou e corrigiu os problemas, como o Media Player travando o
+  arquivo e o ícone que só aparecia depois de apertar Atualizar.
+* **Testes:** testou com cópias de vídeos reais, com capturas de tela do Explorer.
+* **Documentação:** este README e as notas da versão.
+* **Publicação:** criou o repositório, enviou o código e publicou a versão para download.
