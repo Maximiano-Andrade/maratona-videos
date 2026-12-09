@@ -11,7 +11,7 @@ no próprio Explorer:
 ## 📖 Para que serve (em 20 segundos)
 
 Alguém baixou um curso com 60 aulas. Toda vez que abria a pasta, a mesma dúvida:
-*"eu parei em qual?"* Assistiu a 0104 três vezes e nunca achou a 0306.
+*"eu parei em qual?"* Assistiu à mesma aula três vezes e pulou outras sem perceber.
 
 Aí instalou a **Maratona**. Deu play e apareceu um ⏳ no vídeo. Chegou ao fim e virou ✅,
 sozinho. Agora essa pessoa abre a pasta e sabe na hora onde parou.
