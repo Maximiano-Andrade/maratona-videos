@@ -8,6 +8,16 @@ no próprio Explorer:
 * **Tags** (coluna "Marcas"): `⬜ Não assistido`, `⏳ Em andamento`, `✅ Concluído`.
 * **Clique direito → 🎬 Maratona** para marcar à mão, continuar ou ver o progresso.
 
+## 📖 Para que serve (em 20 segundos)
+
+Alguém baixou um curso com 60 aulas. Toda vez que abria a pasta, a mesma dúvida:
+*"eu parei em qual?"* Assistiu a 0104 três vezes e nunca achou a 0306.
+
+Aí instalou a **Maratona**. Deu play e apareceu um ⏳ no vídeo. Chegou ao fim e virou ✅,
+sozinho. Agora essa pessoa abre a pasta e sabe na hora onde parou.
+
+**Moral:** o app não te ensina nada, só não te deixa assistir a mesma aula três vezes. 🎬
+
 > 🤖 **Este projeto foi criado inteiramente pelo Claude**, a IA da Anthropic, usando o
 > [Claude Code](https://claude.com/claude-code). Veja [Créditos](#-créditos).
 
